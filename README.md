@@ -1,2 +1,3 @@
 # Cloud-Based-E-Healthcare-Management-System
-A Cloud-Based E-Healthcare Management System hosts patient data (EHRs) and hospital workflows on the internet. It provides secure, scalable, and remote access to records, appointments, and billing for providers and patients. This replaces costly on-site hardware, improves data sharing, and automates administrative tasks.
+
+![Screenshot 2025-06-30 132612](https://github.com/user-attachments/assets/84754b6f-85fa-4b14-930a-bff57f43df62)
